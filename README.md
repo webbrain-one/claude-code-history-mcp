@@ -1,3 +1,5 @@
+
+
 # Claude Code History MCP Server
 
 An MCP server for retrieving and analyzing Claude Code conversation history with smart filtering and pagination.
@@ -40,7 +42,7 @@ Retrieve paginated conversation history with smart filtering.
 - `limit` (optional): Max entries per page (default: 20)
 - `offset` (optional): Skip entries for pagination (default: 0)
 - `messageTypes` (optional): `["user"]` (default), `["user", "assistant"]`, etc.
-- `timezone` (optional): e.g., "Asia/Tokyo", "UTC" (auto-detected)
+- `timezone` (optional): e.g., "Asia/Tokyo", "UTC" (defaults to system timezone)
 
 **Example:**
 ```json
